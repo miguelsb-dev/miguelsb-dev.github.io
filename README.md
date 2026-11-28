@@ -54,7 +54,7 @@ Sin demo pública. El detalle está en el [portfolio](https://miguelsb-dev.githu
 
 * **[Ciras FC](https://ciras-futbol.infinityfreeapp.com/)** · Organiza partidos de fútbol amateur y equilibra equipos con una pizarra 5v5 y valoración (OVR) en tiempo real. [Código](https://github.com/miguelsb-dev/web-futbol)
 * **[Prelude](https://github.com/miguelsb-dev/prelude-app)** · Reproductor de audio local con biblioteca de metadatos, portadas y letras. Python, SQLite y pywebview.
-* **[Catálogo de perfumería](https://biblioteca-perfumes.infinityfreeapp.com/)** · Filtrado avanzado, registro de usuarios y sesiones en servidor. PHP 8 y MySQL. [Código](https://github.com/miguelsb-dev)
+* **[Catálogo de perfumería](https://biblioteca-perfumes.infinityfreeapp.com/)** · Filtrado avanzado, registro de usuarios y sesiones en servidor. PHP 8 y MySQL. [Código](https://github.com/miguelsb-dev/la-perfumoteca)
 * **En desarrollo:** ecosistema web para un servidor de Minecraft (web, tienda con moneda virtual, minijuegos y launcher) y un buscador de videojuegos con APIs de terceros.
 
 ## 🌱 Aprendiendo
